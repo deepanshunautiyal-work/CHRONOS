@@ -181,7 +181,7 @@ A correlation is an investigative lead, not proof of identity, causation, or wro
 
 The hosted prototype is available at:
 
-**[Open CHRONOS](https://traceweave-forensic-timeline.lovable.app/)**
+**[Open CHRONOS]https://chronos-seven-steel.vercel.app/**
 
 The public application can be explored in a modern web browser.
 
